@@ -12,7 +12,7 @@ import { getTracksByPlaylistId } from "#db/queries/tracks";
 
 router
   .route("/")
-  .get(async (req, res) => {
+  .get(async (_req, res) => {
     const playlists = await getPlaylists();
     res.send(playlists);
   })

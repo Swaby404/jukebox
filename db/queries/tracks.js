@@ -1,6 +1,6 @@
 import db from "#db/client";
 
-export async function createTrack(name, durationMs) {
+export async function createTrack(name, duration_ms) {
   const sql = `
   INSERT INTO tracks
     (name, duration_ms)
@@ -10,7 +10,7 @@ export async function createTrack(name, durationMs) {
   `;
   const {
     rows: [track],
-  } = await db.query(sql, [name, durationMs]);
+  } = await db.query(sql, [name, duration_ms]);
   return track;
 }
 
